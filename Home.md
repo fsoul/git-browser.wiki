@@ -10,4 +10,4 @@ INSTALLATION
 
 1.  Create db 'git' `CREATE DATABASE git`
 
-1.  Move to the 'localhost/protected' and install db migration `php migration install`
+1.  Move to the 'localhost/protected' and install db migration `yiic migrate`
