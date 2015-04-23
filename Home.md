@@ -1,0 +1,13 @@
+Simple GitHub-Browser
+=============================
+
+MobiDev Test Task
+
+INSTALLATION
+------------
+
+1.  Download ZIP or clone this repository `git clone https://github.com/fsoul/git-browser.git`
+
+1.  Create db 'git' `CREATE DATABASE git`
+
+1.  Move to the 'localhost/protected' and install db migration `php migration install`
